@@ -5,7 +5,7 @@ app for Windows/Mac/Linux.
 
 ## Standards
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards).
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards).
 See that repo's `game-repos.md` for which standards apply to game repos and
 which deliberately don't, and its `REPO_SCOPE.md` entry for this repo's
 current scope and open compliance items.
