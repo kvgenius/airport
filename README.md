@@ -9,7 +9,7 @@ weather and emergencies you didn't.
 Rendered isometrically from procedurally-generated `.glb` meshes (flat,
 untextured materials) — no hand-drawn or licensed art assets.
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 — see that repo's `game-repos.md` for how those standards apply to game repos,
 and `TODO.md` here for this game's own backlog.
 
